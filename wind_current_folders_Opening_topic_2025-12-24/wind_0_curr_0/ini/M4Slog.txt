@@ -1,0 +1,26 @@
+
+25-12-24 17:34 m4sw320 wind_0_curr_0 we
+25-12-24 17:34 running 25-09-04 21:48 c:\m4s\prog\m4sw320.exe
+25-12-24 17:34 reading 25-12-24 17:28 c:\m4s\data\wind_0_curr_0\ini\curr.txt
+25-12-24 17:34 reading 25-12-24 17:28 c:\m4s\data\wind_0_curr_0\ini\wind.txt
+25-12-24 17:34 no bottom topography file detected
+25-12-24 17:34 no frame speed file detected
+25-12-24 17:34 no tuning parameter file detected
+25-12-24 17:34 grid size: 1 grid point
+25-12-24 17:34 given horizontal current is single 2d vector
+25-12-24 17:34 horizontal current = (0.00,0.00) m/s
+25-12-24 17:34 vertical current component is not specified
+25-12-24 17:34 given nominal wind is single 2d vector
+25-12-24 17:34 effective wind is given nominal wind
+25-12-24 17:34 effective wind = (0.00,0.00) m/s
+25-12-24 17:34 number of wavenumber / direction bins = 50 / 24
+25-12-24 17:34 wavenumber range = 9.722..1037.545 rad/m
+25-12-24 17:34 maximum bragg wavenumber = 708.657 rad/m
+25-12-24 17:34 equilibrium wave spectrum = elfouhaily et al [1997]
+25-12-24 17:34 only equilibrium wave spectra will be produced
+25-12-24 17:34 creating c:\m4s\data\wind_0_curr_0\wsp\wsp0.bin
+25-12-24 17:34 starting m4sw320 computations
+25-12-24 17:34 closing 25-12-24 17:34 c:\m4s\data\wind_0_curr_0\wsp\wsp0.bin
+25-12-24 17:34 m4sw320 computations completed
+25-12-24 17:34 effective computation time = 00:00:00.004
+25-12-24 17:34 m4sw320 run successfully completed
